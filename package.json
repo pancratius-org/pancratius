@@ -71,5 +71,13 @@
     "temml": "^0.14.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.72.2"
+  },
+  "overrides": {
+    "postcss-html": {
+      "htmlparser2": "^12.0.0"
+    },
+    "svgo": {
+      "css-select": "^7.0.0"
+    }
   }
 }
