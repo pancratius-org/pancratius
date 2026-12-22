@@ -16,7 +16,7 @@ const lang = z.enum(LOCALES);
 // rejected by a hardcoded `(ru|en)` pattern.
 const LOCALE_FILE_RE = new RegExp(`^(.+?)/(${LOCALES.join("|")})\\.md$`);
 const asciiSlug = z.string().regex(/^[a-z0-9][a-z0-9-]*$/, {
-  message: "slug must be lowercase ASCII letters, digits, and hyphens",
+  error: "slug must be lowercase ASCII letters, digits, and hyphens",
 });
 
 const translation = z.discriminatedUnion("source", [
@@ -296,11 +296,11 @@ const pages = defineCollection({
 
 // ISO 8601 duration as YouTube reports it (`PT8M42S`, `PT1H3M`, `PT45S`, …).
 const iso8601Duration = z.string().regex(/^PT(?:\d+H)?(?:\d+M)?(?:\d+S)?$/, {
-  message: "duration must be ISO 8601 (e.g. PT8M42S)",
+  error: "duration must be ISO 8601 (e.g. PT8M42S)",
 });
 
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, {
-  message: "date must be YYYY-MM-DD",
+  error: "date must be YYYY-MM-DD",
 });
 
 // One mirror entry. `platform` keeps the schema open to non-YouTube hosts.

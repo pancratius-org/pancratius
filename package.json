@@ -8,7 +8,7 @@
   "engines": {
     "node": ">=24.16.0 <25"
   },
-  "packageManager": "npm@11.16.0",
+  "packageManager": "npm@11.21.3",
   "scripts": {
     "dev": "npm run generate && node build/sync-pagefind-dev.ts && astro dev",
     "build": "npm run generate && npm run build:site && npm run build:sitemap && npm run build:search-index",
@@ -42,35 +42,35 @@
     "audit:layout-fill": "node audit/layout-fill.ts"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "0.4.9",
-    "@astrojs/rss": "^4.0.19",
-    "@fontsource-variable/inter": "5.3.0",
-    "@fontsource-variable/source-serif-4": "5.3.1",
-    "astro": "7.4.11",
+    "@astrojs/markdown-satteri": "0.5.0",
+    "@astrojs/rss": "^4.0.20",
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/source-serif-4": "5.3.2",
+    "astro": "7.5.2",
     "graphology": "^0.26.0",
     "graphology-layout-forceatlas2": "^0.10.1",
     "pagefind": "^1.6.0",
     "satteri": "0.11.7",
-    "sharp": "^0.35.5",
-    "sigma": "^4.0.6",
+    "sharp": "^0.35.6",
+    "sigma": "^4.1.2",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.65.0",
+    "@playwright/test": "^1.66.1",
     "@types/hast": "^3.0.5",
-    "@types/node": "^24.19.2",
-    "eslint": "^10.14.0",
-    "eslint-plugin-astro": "^3.2.1",
-    "knip": "^6.45.1",
-    "postcss": "^8.5.32",
-    "postcss-html": "^2.0.0",
-    "stylelint": "^18.0.0",
-    "stylelint-config-recommended": "^19.0.0",
-    "temml": "^0.14.0",
+    "@types/node": "^24.19.5",
+    "eslint": "^10.17.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "knip": "^6.57.0",
+    "postcss": "^8.5.35",
+    "postcss-html": "^2.0.1",
+    "stylelint": "^18.2.0",
+    "stylelint-config-recommended": "^19.1.0",
+    "temml": "^0.14.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.76.0"
   },
   "overrides": {
     "postcss-html": {
