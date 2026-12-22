@@ -3190,5 +3190,320 @@
   },
   "community:28ff0a2c": {
     "label": "Mathematics, Resonance and Awareness"
+  },
+  "concept:различие": {
+    "label": "Distinction"
+  },
+  "concept:нужный": {
+    "label": "Necessary"
+  },
+  "concept:связь": {
+    "label": "Connection"
+  },
+  "concept:след": {
+    "label": "Trace"
+  },
+  "concept:уничтожать": {
+    "label": "Destroy"
+  },
+  "concept:поступок": {
+    "label": "Deed"
+  },
+  "concept:направить": {
+    "label": "Direct"
+  },
+  "concept:энергия": {
+    "label": "Energy"
+  },
+  "concept:передать": {
+    "label": "Pass on"
+  },
+  "concept:высота": {
+    "label": "Height"
+  },
+  "concept:невидимый": {
+    "label": "Invisible"
+  },
+  "concept:изменять": {
+    "label": "Change"
+  },
+  "concept:христианский": {
+    "label": "Christian"
+  },
+  "concept:прежний": {
+    "label": "Former"
+  },
+  "concept:направление": {
+    "label": "Direction"
+  },
+  "concept:сохранять": {
+    "label": "Preserve"
+  },
+  "concept:обратный": {
+    "label": "Reverse"
+  },
+  "concept:присваивать": {
+    "label": "Appropriate"
+  },
+  "concept:пропустить": {
+    "label": "Let through"
+  },
+  "concept:оставлять": {
+    "label": "Leave behind"
+  },
+  "concept:уничтожить": {
+    "label": "Destroy"
+  },
+  "concept:острота": {
+    "label": "Sharpness"
+  },
+  "concept:поднять": {
+    "label": "Raise"
+  },
+  "concept:рассеяние": {
+    "label": "Scattering"
+  },
+  "concept:препятствие": {
+    "label": "Obstacle"
+  },
+  "concept:настроить": {
+    "label": "Tune"
+  },
+  "concept:содержание": {
+    "label": "Content"
+  },
+  "concept:зрелость": {
+    "label": "Maturity"
+  },
+  "concept:больший": {
+    "label": "Greater"
+  },
+  "concept:вес": {
+    "label": "Weight"
+  },
+  "concept:сохранение": {
+    "label": "Preservation"
+  },
+  "concept:гасить": {
+    "label": "Extinguish"
+  },
+  "concept:согласовать": {
+    "label": "Reconcile"
+  },
+  "concept:поддерживать": {
+    "label": "Sustain"
+  },
+  "concept:башня": {
+    "label": "Tower"
+  },
+  "concept:попросить": {
+    "label": "Ask"
+  },
+  "concept:выдержать": {
+    "label": "Withstand"
+  },
+  "concept:очищение": {
+    "label": "Purification"
+  },
+  "concept:собирать": {
+    "label": "Gather"
+  },
+  "concept:окончательный": {
+    "label": "Final"
+  },
+  "concept:чужой": {
+    "label": "Someone else's"
+  },
+  "concept:информация": {
+    "label": "Information"
+  },
+  "concept:произнести": {
+    "label": "Utter"
+  },
+  "concept:произносить": {
+    "label": "Utter"
+  },
+  "concept:очистить": {
+    "label": "Purify"
+  },
+  "concept:признать": {
+    "label": "Acknowledge"
+  },
+  "concept:контраст": {
+    "label": "Contrast"
+  },
+  "concept:материя": {
+    "label": "Matter"
+  },
+  "concept:распространяться": {
+    "label": "Spread"
+  },
+  "concept:рана": {
+    "label": "Wound"
+  },
+  "concept:открываться": {
+    "label": "Open up"
+  },
+  "concept:усиливать": {
+    "label": "Strengthen"
+  },
+  "concept:рождать": {
+    "label": "Give birth"
+  },
+  "concept:удар": {
+    "label": "Blow"
+  },
+  "concept:превращать": {
+    "label": "Transform"
+  },
+  "concept:личный": {
+    "label": "Personal"
+  },
+  "concept:вернуться": {
+    "label": "Return"
+  },
+  "concept:всякий": {
+    "label": "Every"
+  },
+  "concept:поставить": {
+    "label": "Place"
+  },
+  "concept:верный": {
+    "label": "Faithful"
+  },
+  "concept:открытость": {
+    "label": "Openness"
+  },
+  "concept:прохождение": {
+    "label": "Passage"
+  },
+  "concept:присвоение": {
+    "label": "Appropriation"
+  },
+  "concept:отклик": {
+    "label": "Response"
+  },
+  "concept:основание": {
+    "label": "Foundation"
+  },
+  "concept:возможный": {
+    "label": "Possible"
+  },
+  "concept:корень": {
+    "label": "Root"
+  },
+  "concept:энн": {
+    "label": "Anne"
+  },
+  "concept:сильный": {
+    "label": "Strong"
+  },
+  "concept:пустой": {
+    "label": "Empty"
+  },
+  "concept:выдерживать": {
+    "label": "Endure"
+  },
+  "concept:позволять": {
+    "label": "Allow"
+  },
+  "concept:стучать": {
+    "label": "Knock"
+  },
+  "concept:звезда": {
+    "label": "Star"
+  },
+  "concept:уметь": {
+    "label": "Know how"
+  },
+  "concept:физический": {
+    "label": "Physical"
+  },
+  "concept:мера": {
+    "label": "Measure"
+  },
+  "concept:переход": {
+    "label": "Transition"
+  },
+  "concept:привыкнуть": {
+    "label": "Get used to"
+  },
+  "concept:обязать": {
+    "label": "Oblige"
+  },
+  "concept:важный": {
+    "label": "Important"
+  },
+  "concept:насилие": {
+    "label": "Violence"
+  },
+  "community:5d9867eb": {
+    "label": "Connection"
+  },
+  "community:0a4ea2f4": {
+    "label": "Death"
+  },
+  "community:2cfc72ce": {
+    "label": "Subject"
+  },
+  "community:64fba060": {
+    "label": "Word"
+  },
+  "community:1a60d759": {
+    "label": "Door"
+  },
+  "community:2a5602ff": {
+    "label": "Having"
+  },
+  "community:a01160f3": {
+    "label": "Source"
+  },
+  "community:14261f15": {
+    "label": "Demand"
+  },
+  "community:bcf89dba": {
+    "label": "Vessel"
+  },
+  "community:dfb61c00": {
+    "label": "Truth"
+  },
+  "community:8563dac8": {
+    "label": "Book"
+  },
+  "community:769a4da4": {
+    "label": "Path"
+  },
+  "community:79806558": {
+    "label": "Human Being"
+  },
+  "community:6e8c20dc": {
+    "label": "Light"
+  },
+  "community:2a05d693": {
+    "label": "Creator"
+  },
+  "community:9794d9df": {
+    "label": "Son"
+  },
+  "community:7574711d": {
+    "label": "Christ"
+  },
+  "community:b899d14e": {
+    "label": "Spirit"
+  },
+  "community:2ab7a86f": {
+    "label": "Woman"
+  },
+  "community:3a3223d1": {
+    "label": "Loss"
+  },
+  "community:67114e76": {
+    "label": "Earth, Christ and the People"
+  },
+  "community:7205e9ef": {
+    "label": "Resonance, Subject and Structure"
+  },
+  "community:df3c711e": {
+    "label": "Calling, Betrayal and Price"
   }
 }
