@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:20:55Z",
+  "generated_at": "2026-12-22T23:25:34Z",
   "mode": "books",
   "params": {
     "edge_weight": "tfidf-cosine",
@@ -5770,7 +5770,12 @@
       "number": 79,
       "label": "Теологическая физика",
       "title": "Теологическая физика",
-      "tags": [],
+      "tags": [
+        "наука",
+        "Диалоги с Творцом",
+        "Свет",
+        "Присутствие"
+      ],
       "frequency": 405523,
       "degree": 9,
       "weighted_degree": 4.901,
@@ -8756,9 +8761,13 @@
       "id": "80-kak-uslyshat",
       "slug": "80-kak-uslyshat",
       "number": 80,
-      "label": "Как услышать. Продолжение последнего слова The Disclosure Day",
-      "title": "Как услышать. Продолжение последнего слова The Disclosure Day",
-      "tags": [],
+      "label": "Как услышать? Продолжение последнего слова Disclosure Day",
+      "title": "Как услышать? Продолжение последнего слова Disclosure Day",
+      "tags": [
+        "КиноЕвангелие",
+        "Осознание",
+        "Присутствие"
+      ],
       "frequency": 23351,
       "degree": 8,
       "weighted_degree": 3.1006,
@@ -10233,7 +10242,11 @@
       "number": 83,
       "label": "Мария",
       "title": "Мария",
-      "tags": [],
+      "tags": [
+        "Библия",
+        "Любовь",
+        "Свет"
+      ],
       "frequency": 57330,
       "degree": 7,
       "weighted_degree": 3.175,
@@ -16245,7 +16258,11 @@
       "number": 82,
       "label": "Два свидетеля Апокалипсиса: «Слушай»",
       "title": "Два свидетеля Апокалипсиса: «Слушай»",
-      "tags": [],
+      "tags": [
+        "Апокалипсис",
+        "Библия",
+        "Сердце"
+      ],
       "frequency": 19513,
       "degree": 5,
       "weighted_degree": 2.2152,
@@ -16327,7 +16344,7 @@
         {
           "slug": "80-kak-uslyshat",
           "kind": "book",
-          "title": "Как услышать. Продолжение последнего слова The Disclosure Day",
+          "title": "Как услышать? Продолжение последнего слова Disclosure Day",
           "weight": 0.4926,
           "shared_concepts": [
             {
@@ -17305,7 +17322,7 @@
         {
           "slug": "80-kak-uslyshat",
           "kind": "book",
-          "title": "Как услышать. Продолжение последнего слова The Disclosure Day",
+          "title": "Как услышать? Продолжение последнего слова Disclosure Day",
           "weight": 0.3321,
           "shared_concepts": [
             {
@@ -22483,7 +22500,7 @@
         {
           "slug": "80-kak-uslyshat",
           "kind": "book",
-          "title": "Как услышать. Продолжение последнего слова The Disclosure Day",
+          "title": "Как услышать? Продолжение последнего слова Disclosure Day",
           "weight": 0.2684,
           "shared_concepts": [
             {
@@ -24600,7 +24617,7 @@
         {
           "slug": "80-kak-uslyshat",
           "kind": "book",
-          "title": "Как услышать. Продолжение последнего слова The Disclosure Day",
+          "title": "Как услышать? Продолжение последнего слова Disclosure Day",
           "weight": 0.2226,
           "shared_concepts": [
             {
