@@ -46,7 +46,7 @@ dev = [
   "google-api-python-client-stubs>=1.37.0",
   "pytest>=9.0",
   "ruff>=0.15.14",
-  "ty==0.0.99",
+  "ty==1.5.0",
   "types-networkx>=3.6.1.20260518",
   "types-pillow>=10.2.0.20240822",
   "types-pyyaml>=6.0.12.20260518",
@@ -125,7 +125,7 @@ exclude = ["audit/fixtures"]
 
 [tool.ty.rules]
 unresolved-reference = "error"
-ignore-comment-unknown-rule = "error"
+unknown-rule-in-ignore-comment = "error"
 unused-ignore-comment = "error"
 unused-type-ignore-comment = "error"
 
@@ -133,7 +133,7 @@ possibly-unresolved-reference = "warn"
 possibly-missing-import = "warn"
 possibly-missing-attribute = "warn"
 deprecated = "warn"
-unused-awaitable = "warn"
+unused-coroutine = "warn"
 
 [tool.ty.analysis]
 respect-type-ignore-comments = false
