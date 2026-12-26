@@ -37,6 +37,7 @@ import re
 import sys
 from pathlib import Path
 
+from audit.lineated_markdown import lineated_wrappers
 from pancratius.footnotes import is_definition_line
 
 
@@ -48,11 +49,6 @@ def _audit_root() -> Path:
 ROOT = _audit_root()
 CONTENT = ROOT / "src" / "content"
 
-LINEATED_WRAPPER_RE = re.compile(
-    r'<div\s+class=(?P<quote>["\'])(?P<class>lineated(?:\s+verse)?)(?P=quote)>\n'
-    r"(?P<body>.*?)\n</div>",
-    re.S,
-)
 # A subpage is verse-register iff its frontmatter sets `weight: verse` (the only
 # weight ProjectSubpagePage maps to <Verse>); the mission page is the one <Verse>
 # page route. Both render their WHOLE body as lineated verse.
@@ -91,14 +87,12 @@ def _strip_footnote_appendix(lines: list[str]) -> list[str]:
 
 def _check_lineated_wrappers(path: Path, text: str, failures: list[str]) -> int:
     checked = 0
-    for match in LINEATED_WRAPPER_RE.finditer(text):
-        class_name = re.sub(r"\s+", " ", match.group("class")).strip()
+    for classes, first_body_line, lines in lineated_wrappers(text):
+        class_name = " ".join(classes.split())
         checked += 1
         label = f"{class_name} wrapper"
-        inner = match.group("body")
-        lines = inner.split("\n")
         for idx in _check_stanza_lines(lines):
-            line_no = text[: match.start()].count("\n") + 1 + idx + 1
+            line_no = first_body_line + idx
             failures.append(
                 f"{path}:{line_no}: {label} line lost its two-space hard break: "
                 f"{lines[idx]!r}"

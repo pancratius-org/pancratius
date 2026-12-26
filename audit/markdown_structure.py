@@ -16,6 +16,7 @@ from dataclasses import dataclass
 from enum import Enum
 from pathlib import Path
 
+from audit.lineated_markdown import lineated_wrappers
 from pancratius.thematic import is_setext_underline_marker, is_thematic_marker
 
 
@@ -27,11 +28,6 @@ def _audit_root() -> Path:
 ROOT = _audit_root()
 CONTENT = ROOT / "src" / "content"
 
-LINEATED_DIV_RE = re.compile(
-    r'<div\b[^>]*\bclass=(?P<quote>["\'])(?P<class>[^"\']*\blineated\b[^"\']*)(?P=quote)[^>]*>\n'
-    r"(?P<body>.*?)\n</div>",
-    re.S,
-)
 FENCE_OPEN_RE = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
 ATX_HEADING_RE = re.compile(r"^ {0,3}#{1,6}(?:\s|$)")
 RAW_HEADING_RE = re.compile(r"<\s*/?\s*h[1-6]\b", re.I)
@@ -166,11 +162,10 @@ def _scan_body_markers(path: Path, body: MarkdownBody, failures: list[str]) -> N
 
 
 def _scan_lineated_wrappers(path: Path, text: str, failures: list[str]) -> None:
-    for match in LINEATED_DIV_RE.finditer(text):
-        class_name = re.sub(r"\s+", " ", match.group("class")).strip()
-        line_offset = text[: match.start("body")].count("\n")
-        for idx, line in enumerate(match.group("body").splitlines()):
-            line_no = line_offset + idx + 1
+    for classes, first_body_line, lines in lineated_wrappers(text):
+        class_name = " ".join(classes.split())
+        for idx, line in enumerate(lines):
+            line_no = first_body_line + idx
             if ATX_HEADING_RE.match(line):
                 failures.append(
                     f"{path}:{line_no}: {class_name} wrapper contains ATX heading syntax: {line!r}"
